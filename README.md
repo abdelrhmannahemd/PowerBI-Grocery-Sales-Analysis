@@ -57,11 +57,10 @@ The analysis includes the following KPI and reporting areas:
 - Customer Segmentation
 - Top-Selling Products
 
-Numerical KPI values are not listed here because they have not been independently verified in the available project review.
 
 ## 8. Key Business Insights
 
-The project supports analysis of profitable product categories, customer purchasing behavior, sales trends, delivery performance, and regional sales and profit. Data quality issues identified during EDA are also considered before the dashboard modeling stage. Specific numerical findings are not stated without verified dashboard values.
+The project explores profitable product categories, customer purchasing behavior, sales trends, delivery performance, and regional sales and profit. Data quality issues identified during EDA are considered before the dashboard modeling stage.
 
 ## 9. Skills Demonstrated
 
